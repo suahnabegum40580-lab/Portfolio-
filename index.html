@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suhana Begum | Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #faf9ff;
+    color: #302b40;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #7954c8;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #7954c8;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #eee7ff, #fff);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero small {
+    color: #7954c8;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 18px 0;
+    color: #29223d;
+}
+
+.hero h1 span {
+    color: #7954c8;
+}
+
+.hero p {
+    color: #666;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 25px 8px 0;
+    padding: 13px 28px;
+    border-radius: 7px;
+    background: #7954c8;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #5b3b9f;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    color: #7954c8;
+    border: 1px solid #7954c8;
+}
+
+.btn-outline:hover {
+    color: white;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #888;
+    margin-bottom: 45px;
+    font-size: 14px;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #666;
+    line-height: 2;
+}
+
+.education {
+    background: #f0ebff;
+}
+
+.education-container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.education-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #7954c8;
+    box-shadow: 0 5px 15px rgba(0,0,0,.04);
+    transition: .3s;
+}
+
+.education-card:hover,
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.education-card h3 {
+    color: #7954c8;
+    margin-bottom: 8px;
+}
+
+.education-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.skills-grid,
+.interest-grid,
+.goal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.info-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    transition: .3s;
+}
+
+.info-card .icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    color: #7954c8;
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.info-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.interests {
+    background: #f0ebff;
+}
+
+.achievements {
+    text-align: center;
+}
+
+.achievement-box {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    color: #777;
+    line-height: 1.8;
+}
+
+.contact {
+    background: #29223d;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact p {
+    color: #ddd;
+    line-height: 2;
+}
+
+.contact a {
+    color: #d2bdff;
+    text-decoration: none;
+}
+
+.contact .btn {
+    color: white;
+    background: #7954c8;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #1e192c;
+    color: #ccc;
+    font-size: 13px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .skills-grid,
+    .interest-grid,
+    .goal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+
+@media(max-width: 480px) {
+    .skills-grid,
+    .interest-grid,
+    .goal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Suhana.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <small>WELCOME TO MY PERSONAL PORTFOLIO</small>
+        <h1>Hello, I'm <span>Suhana Begum</span></h1>
+        <p>
+            An enthusiastic Honours 3rd Year student at Metropolitan University.
+            I believe in continuous learning, personal growth and building a
+            successful future through knowledge and dedication.
+        </p>
+        <a href="#about" class="btn">Discover More</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-subtitle">Get to know me better</p>
+
+    <div class="about-text">
+        <p>
+            Hello! I am Suhana Begum, currently studying in the 3rd year
+            of my Honours degree at Metropolitan University.
+            I am a dedicated and enthusiastic student who enjoys
+            learning new things and gaining knowledge.
+        </p>
+        <p>
+            I believe that education, hard work and positive thinking
+            are important for achieving success. I always try to
+            improve myself and explore new opportunities.
+        </p>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+    <h2 class="section-title">My Education</h2>
+    <p class="section-subtitle">My academic journey</p>
+
+    <div class="education-container">
+        <div class="education-card">
+            <h3>Honours – 3rd Year</h3>
+            <p>Metropolitan University</p>
+            <p>Currently Studying</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <p>Sylhet United Model College</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Secondary School Certificate (SSC)</h3>
+            <p>Chiknagol Adhorsha High School</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <p class="section-subtitle">Personal skills I value and develop</p>
+
+    <div class="skills-grid">
+        <div class="info-card">
+            <div class="icon">💬</div>
+            <h3>Communication</h3>
+            <p>Sharing ideas and communicating with others effectively.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🤝</div>
+            <h3>Teamwork</h3>
+            <p>Working together and respecting different opinions.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">💡</div>
+            <h3>Problem Solving</h3>
+            <p>Thinking positively and finding solutions to challenges.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">⏰</div>
+            <h3>Time Management</h3>
+            <p>Organizing daily tasks and managing time responsibly.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">📚</div>
+            <h3>Quick Learning</h3>
+            <p>Learning new concepts and gaining knowledge.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🎯</div>
+            <h3>Dedication</h3>
+            <p>Staying focused and committed to personal goals.</p>
+        </div>
+    </div>
+</section>
+
+<!-- INTERESTS -->
+<section class="interests" id="interests">
+    <h2 class="section-title">My Interests</h2>
+    <p class="section-subtitle">Things I enjoy</p>
+
+    <div class="interest-grid">
+        <div class="info-card">
+            <div class="icon">📖</div>
+            <h3>Reading</h3>
+            <p>Exploring new ideas through reading and learning.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🌱</div>
+            <h3>Self Development</h3>
+            <p>Improving knowledge, confidence and abilities.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">💻</div>
+            <h3>Technology</h3>
+            <p>Exploring technology and its modern developments.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🎨</div>
+            <h3>Creativity</h3>
+            <p>Enjoying creative ideas and activities.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🌍</div>
+            <h3>Exploring</h3>
+            <p>Discovering new experiences and opportunities.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">✨</div>
+            <h3>Personal Growth</h3>
+            <p>Becoming a better and more capable person.</p>
+        </div>
+    </div>
+</section>
+
+<!-- GOALS -->
+<section id="goals">
+    <h2 class="section-title">My Future Goals</h2>
+    <p class="section-subtitle">What I want to achieve</p>
+
+    <div class="goal-grid">
+        <div class="info-card">
+            <div class="icon">🎓</div>
+            <h3>Academic Success</h3>
+            <p>Complete my Honours degree successfully.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🚀</div>
+            <h3>Career Growth</h3>
+            <p>Build a successful career through continuous learning.</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🌟</div>
+            <h3>Personal Development</h3>
+            <p>Develop my skills and become more confident.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements" id="achievements">
+    <h2 class="section-title">Achievements & Certificates</h2>
+    <p class="section-subtitle">My academic and personal accomplishments</p>
+
+    <div class="achievement-box">
+        <p>
+            This section is dedicated to my academic achievements,
+            certificates, awards and future accomplishments.
+            I look forward to adding more milestones to my journey.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-subtitle">Feel free to contact me</p>
+
+    <p><strong>Name:</strong> Suhana Begum</p>
+    <p><strong>University:</strong> Metropolitan University</p>
+    <p>
+        <strong>Email:</strong>
+        <a href="mailto:suahnabegum40580@gmail.com">
+            suahnabegum40580@gmail.com
+        </a>
+    </p>
+
+    <a href="mailto:suahnabegum40580@gmail.com" class="btn">
+        Send Me an Email
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Suhana Begum | Personal Portfolio</p>
+    <p>Designed with care.</p>
+</footer>
+
+</body>
+</html>
